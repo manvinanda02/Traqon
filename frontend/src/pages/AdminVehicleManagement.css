@@ -1,0 +1,292 @@
+.vehicle-page {
+  display: flex;
+  height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  background: #f5f7fa;
+  overflow-y: auto;
+}
+
+.vehicle-container {
+  padding: 2rem;
+  background: #fff;
+  margin: 1rem;
+  border-radius: 8px;
+}
+
+.vehicle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-shrink: 0;
+}
+
+.search-filter-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 12px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.filter-select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sort-btn, .filter-btn {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #e9e9e9;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.vehicle-table-container {
+  flex: 1;
+  overflow: auto;
+  margin-bottom: 1rem;
+}
+
+.vehicle-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.vehicle-table th, .vehicle-table td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.vehicle-table th {
+  background: #cfe8ff;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  padding-right: 20px;
+}
+
+.vehicle-table th:hover {
+  background: #b3d7ff;
+}
+
+.vehicle-table th::after {
+  content: '↕';
+  position: absolute;
+  right: 8px;
+  color: #666;
+  font-size: 12px;
+}
+
+.vehicle-table th[data-sort="asc"]::after {
+  content: '↑';
+}
+
+.vehicle-table th[data-sort="desc"]::after {
+  content: '↓';
+}
+
+/* Status styles */
+.status {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.status.available {
+  color: #2e7d32;
+  background-color: #e8f5e9;
+}
+
+.status.assigned {
+  color: #1565c0;
+  background-color: #e3f2fd;
+}
+
+.status.company-owned {
+  color: #6a1b9a;
+  background-color: #f3e5f5;
+}
+
+.action-icon {
+  margin-right: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #003366;
+  background: none;
+  border: none;
+}
+
+.action-icon.delete {
+  color: red;
+}
+
+.add-button-container {
+  flex-shrink: 0;
+  margin-top: 1rem;
+}
+
+.add-button {
+  background: #2e5bff;
+  color: white;
+  border: solid;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.add-button:hover {
+  background: #3d61e7;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal input, .modal select {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  border: 1px solid #ef9a9a;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.modal select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Contact information styles */
+.vehicle-table td {
+  vertical-align: middle;
+}
+
+.vehicle-table td br {
+  margin: 4px 0;
+}
+
+/* Make the table responsive */
+@media screen and (max-width: 1024px) {
+  .vehicle-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* Status badge styles */
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 12px;
+  text-align: center;
+}
+
+.status-badge.active {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.inactive {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.status-badge.available {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-badge.maintenance {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.available-vehicles-section {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+}

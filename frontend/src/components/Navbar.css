@@ -1,0 +1,89 @@
+/* Import Rubik font */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+
+.navbar {
+  font-family: 'Rubik', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3%;
+  border-bottom: 1px solid #EFF5FA;
+  box-shadow: 0 8px 9px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.left-group {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem; /* slightly more space for balance */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 48px;
+  width: auto;
+}
+
+.brand-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0e9fdd;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-link {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+.navbar .nav-link:hover {
+  color: #0e9fdd;
+}
+
+.nav-links .nav-link.active {
+  font-weight: 600;
+  border-bottom: 2px solid #0e9fdd;
+}
+
+.btn {
+  font-family: 'Rubik', sans-serif;
+  padding: 10px 28px;
+  font-size: 1rem;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+  color: #f0f0f0;
+}
+
+.btn:hover a {
+  color: #f0f0f0;
+}

@@ -1,0 +1,12 @@
+/* Reset and general styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+

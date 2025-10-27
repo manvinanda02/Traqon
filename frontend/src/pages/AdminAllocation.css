@@ -1,0 +1,370 @@
+.allocation-form {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.10);
+  padding: 40px 48px 32px 48px;
+  min-width: 800px;
+  max-width: 900px;
+  width: 100%;
+  height: 70%;
+  margin: 0 auto;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.allocation-form-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.allocation-select {
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 16px;
+  min-width: 170px;
+  background: #f7f7fa;
+  transition: border 0.2s;
+}
+
+.allocation-select:focus {
+  border: 1.5px solid #2e5bff;
+  outline: none;
+}
+
+.allocation-search {
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 16px;
+  min-width: 180px;
+  background: #f7f7fa;
+  margin-left: auto;
+}
+
+.allocation-form-body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.allocation-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 0;
+}
+
+.allocation-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.allocation-field label {
+  font-weight: 500;
+  margin-bottom: 2px;
+  font-size: 15px;
+  color: #2a2a2a;
+  letter-spacing: 0.01em;
+}
+
+.allocation-field input[type="text"],
+.allocation-field input[type="date"],
+.allocation-field input[type="time"] {
+  padding: 11px 3px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 16px;
+  background: #f7f7fa;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.allocation-field input:focus {
+  border: 1.5px solid #2e5bff;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding-right: 2.2em;
+  box-sizing: border-box;
+}
+
+.location-icon {
+  position: absolute;
+  right: 0.7em;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2em;
+  color: #6c63ff;
+  cursor: pointer;
+  z-index: 2;
+  background: transparent;
+  pointer-events: auto;
+  transition: color 0.2s;
+}
+
+.location-icon:hover {
+  color: #2e5bff;
+  filter: drop-shadow(0 0 2px #2e5bff88);
+}
+
+.allocation-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.cancel-btn, .ok-btn {
+  padding: 11px 38px;
+  border-radius: 7px;
+  font-size: 17px;
+  font-weight: 600;
+  border: 2px solid #2e5bff;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(46,91,255,0.04);
+}
+
+.cancel-btn {
+  background: #fff;
+  color: #2e5bff;
+}
+
+.cancel-btn:hover {
+  background: #f0f4ff;
+  color: #1d3ebf;
+}
+
+.ok-btn {
+  background: #2e5bff;
+  color: #fff;
+}
+
+.ok-btn:hover {
+  background: #1d3ebf;
+  color: #fff;
+}
+
+/* Form Validation Styles */
+.modern-input.error,
+.modern-select.error {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Status Badge Styles */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-badge.assigned {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+.status-badge.in_transit {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-badge.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Auto-selection Badge */
+.auto-badge {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .allocation-form {
+    padding: 28px 10vw 24px 10vw;
+    min-width: unset;
+    max-width: 98vw;
+  }
+  .allocation-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .allocation-form {
+    padding: 18px 2vw 16px 2vw;
+    border-radius: 10px;
+  }
+  .allocation-content {
+    padding: 10px 0;
+  }
+}
+
+/* Modal appearance improvements */
+.modal.modern-modal {
+  max-width: 540px;
+  width: 95vw;
+  padding: 32px 24px 24px 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+  background: #fff;
+  margin: 0 auto;
+}
+
+.allocation-form {
+  min-width: unset;
+  max-width: 100%;
+  width: 100%;
+  padding: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 900px) {
+  .modal.modern-modal {
+    max-width: 98vw;
+    padding: 18px 2vw 16px 2vw;
+  }
+  .allocation-form {
+    padding: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .modal.modern-modal {
+    padding: 8px 1vw 8px 1vw;
+    border-radius: 10px;
+  }
+  .allocation-form {
+    padding: 0;
+    border-radius: 10px;
+  }
+}
+
+/* Field alignment improvements */
+.allocation-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 0;
+}
+@media (max-width: 700px) {
+  .allocation-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.searchable-select {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 14px;
+  background: #f7f7fa;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.search-input:focus {
+  border: 1.5px solid #2e5bff;
+}
+
+.searchable-select .modern-select {
+  width: 100%;
+}
+
+/* React Select Styles */
+.react-select {
+  width: 100%;
+}
+
+.react-select .select__control {
+  border: 1.5px solid #d1d5db;
+  border-radius: 7px;
+  min-height: 42px;
+  background: #f7f7fa;
+  transition: border 0.2s;
+}
+
+.react-select .select__control:hover {
+  border-color: #2e5bff;
+}
+
+.react-select .select__control--is-focused {
+  border-color: #2e5bff;
+  box-shadow: 0 0 0 1px #2e5bff;
+}
+
+.react-select .select__menu {
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.react-select .select__option {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.react-select .select__option--is-focused {
+  background-color: #f0f4ff;
+}
+
+.react-select .select__option--is-selected {
+  background-color: #2e5bff;
+  color: white;
+}
+
+.react-select.error .select__control {
+  border-color: #dc2626;
+}
+
+/* Remove old searchable-select styles */
+.searchable-select,
+.search-input {
+  display: none;
+}
+
+.truncate-cell {
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+} 

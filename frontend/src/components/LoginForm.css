@@ -1,0 +1,194 @@
+.login-box {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px 40px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0px 0px 18px rgba(0, 128, 255, 0.3);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    min-height: 40vh;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #003366;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Primary button styles */
+button.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 10px 0;
+}
+
+button.primary-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Link button styles */
+.link-btn {
+    background: none;
+    border: none;
+    color: #007bff;
+    padding: 8px 0;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 14px;
+    width: auto;
+    margin: 5px 0;
+}
+
+.link-btn:hover {
+    color: #0056b3;
+}
+
+/* OTP button styles */
+button.otp-btn {
+    width: auto;
+    min-width: 120px;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 10px 0;
+}
+
+button.otp-btn:hover {
+    background-color: #218838;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.success-message {
+    color: #28a745;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        margin: 40px 20px;
+        padding: 20px;
+    }
+    
+    button.primary-btn,
+    button.otp-btn {
+        width: 100%;
+    }
+}
+  
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.tabs span {
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    color: #333;
+    font-weight: 500;
+}
+
+.tabs .active {
+    border-bottom: 2px solid #007bff;
+    color: #007bff;
+}
+
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-box label {
+    display: block;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.login-box label input {
+    margin-right: 8px;
+}
+
+.login-box a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.link-text {
+    color: #007bff;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.link-text:hover {
+    color: #0056b3;
+}
+
+.btn-otp{
+    align-items: center;
+}
+  

@@ -1,0 +1,26 @@
+/* src/pages/LiveLocation.css */
+.dashboard-container {
+  display: flex;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.dashboard-content {
+  padding: 20px;
+}
+
+.location-map {
+  height: 400px;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #333;
+  font-size: 24px;
+}

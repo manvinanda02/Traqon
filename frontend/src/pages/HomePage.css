@@ -1,0 +1,316 @@
+/* Hero Section */
+.hero {
+    display: flex;  
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 5%;
+    background: linear-gradient(to right, #d9f2fb, #fefefe);
+    background-image: url('/public/img/bg.png');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+  }
+  
+  .hero-text {
+    flex: 1 1 45%;
+    text-align: left;
+  }
+  
+  .hero-text h1 {
+    font-size: 3.5rem;
+    color: #001F3F;
+    margin-bottom: 1rem;
+  }
+  
+  .hero-line {
+    width: 550px;
+    height: 3px;
+    background-color: #333435;
+    border: none;
+    margin: 1rem 0;
+    border-radius: 1px;
+  }
+  
+  
+  .hero-text .highlight {
+    font-weight: bold;
+  }
+  
+  .hero-text p {
+    font-size: 1.3rem;
+    color: #333435;
+    margin-bottom: 1.5rem;
+  }
+  
+  .cta-btn1 {
+    background-color: #0D47A1;
+    color: white;                                    
+    border: none;
+    padding: 10px 30px; /* Increase padding for bigger button */
+    font-size: 1.2rem;   /* Increase font size */
+    border-radius: 20px;  /* Slightly larger radius for rounded edges */
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 9px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hero-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .hero-img img {
+    max-width: 150%;
+    height: 50vh;
+    object-fit: contain;
+  }
+  
+  /* About Section */
+  .about {
+    
+    background-color: white;
+    height: 40vh;
+  }
+  
+  .about h2 {
+    font-size: 3rem;
+    text-align: center;
+    color: #00264d;
+    margin-bottom: 1rem;
+  }
+  
+  .about p {
+    font-size: 1.1rem;
+    color: #333;
+    max-width: auto;
+    margin: 0 auto;
+    padding: 0 6rem;
+    line-height: 1.9;
+  }
+  
+  /* Mission Section */
+  .mission {
+  padding: 0rem 4%;
+  background-color: #0D47A1;
+  color: white;
+  text-align: center; /* Center the heading and content */
+}
+
+.mission h2 {
+  font-size: 3rem;
+  margin-bottom: 0rem;
+  text-align: center; /* Ensure heading is centered */
+}
+
+.mission-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Center the content horizontally */
+  align-items: center;
+  gap: 2rem; /* Optional: adds space between image and tags */
+}
+  .mission-content img {
+    max-width: 450px;
+    width: 100%;
+    margin: 1rem;
+    margin-left: -20px;
+    flex-shrink: 0;
+  }
+  
+  .mission-tags {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 0rem;
+    max-width: 900px; /* Optional: keeps layout tidy */
+    max-height: 600px;
+    margin-left: 1rem; /* Space between image and tags */
+  }
+  
+  .mission-tags div {
+    background-color: #0D47A1;
+    padding: 16px 24px;
+    border-radius: 10px;
+    font-size: 1.1rem;        /* Bigger text */
+    font-weight: 500;         /* Slightly bolder text */
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border: 2px solid #ffffff;
+  }
+  
+  /* Services Section */
+  .services {
+    background: linear-gradient(to bottom right, #f0f8ff, #e0f7fa);
+    background-image: url('/public/img/bg.png');
+    background-size: cover;
+    background-position: center;
+    padding: 3rem 2rem;
+    text-align: center;
+    color: #00264d;
+  }
+  
+  .services h2 {
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
+    margin-top: 0;
+  }
+  
+  .services-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .services-left,
+  .services-right {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .services-center img {
+    width: 180px;
+    height: auto;
+  }
+  
+  .service-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .service-item p {
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
+  .services-bottom {
+    margin-top: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .services-bottom h4 {
+    font-size: 1.2rem;
+  }
+  
+  .services-bottom p {
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
+  /* CTA Section */
+  .cta-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d47a1;
+    color: white;
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 1000px;
+  }
+  
+  .cta-text {
+    font-size: 1.4rem;
+    font-weight: bold;
+  }
+  
+  .cta-btn {
+    background-color: #b2f59f;
+    color: #000;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .cta-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .cta-icon {
+    font-size: 1.2rem;
+  }
+  
+  
+  /* Highlights Section */
+  .why-choose-us {
+    background-color: #f8fcfe;
+    background-image: url('/public/img/bg2.png');
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 5%;
+    color: #00264d;
+  }
+  
+  .why-choose-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .why-choose-img {
+    flex: 1;
+    max-width: 500px;
+    margin-left: 80px;
+  }
+  
+  .why-choose-img img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .why-choose-content {
+    flex: 1;
+    max-width: 600px;
+    text-align: left;
+  }
+  
+  .why-choose-content h5 {
+    font-size: 1.2rem;
+    color: #003366;
+    margin-bottom: 0.5rem;
+  }
+  
+  .why-choose-content h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+  }
+  
+  .why-choose-content ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .why-choose-content li {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+    line-height: 1.5;
+  }
+  .icon-green {
+    color: green;
+    margin-right: 10px;
+  }

@@ -1,0 +1,109 @@
+.header {
+  background-color: #0D47A1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  width: 50px;
+  height: 50px;
+  background-size: contain;
+  display: inline-block;
+}
+
+.logo-text {
+  font-size: 30px;
+  font-weight: bold;
+  color: #30c3ec;
+}
+
+/* SEARCH BAR with ICONS */
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #d6e0f5;
+  border-radius: 6px;
+  padding: 6px 10px;
+  max-width: 300px;
+  width: 100%;
+  margin-left: auto; /* Center it if needed */
+  margin-right: 20px; 
+}
+
+.search-bar {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  margin: 0 6px;
+}
+
+.search-icon,
+.clear-icon {
+  position: absolute;
+  right: 12px;
+  color: #888;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.clear-icon {
+  margin-left: 4px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  font-style: italic;
+}
+
+.icon {
+  font-size: 45px;
+  margin-left: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.profile-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  color:#000;
+  min-width: 160px;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.dropdown-menu div {
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown-menu div:hover {
+  background: #f0f0f0;
+}

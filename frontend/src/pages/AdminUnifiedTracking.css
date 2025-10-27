@@ -1,0 +1,154 @@
+.admin-unified-tracking {
+  width: 100%;
+  padding: 20px;
+  height: calc(100vh - 64px); /* Adjust based on your header height */
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-unified-tracking .back-button {
+  margin-bottom: 20px;
+  width: fit-content;
+}
+
+.tracking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+.tracking-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.tracking-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tracking-search-bar {
+  position: relative;
+  width: 300px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.tracking-search-bar input {
+  width: 100%;
+  padding: 8px 10px 8px 35px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.tracking-search-bar input:focus {
+  outline: none;
+  border-color: #1890ff;
+}
+
+.tracking-table-wrapper {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.tracking-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.tracking-table th,
+.tracking-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tracking-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+  color: #333;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.tracking-table tbody {
+  overflow-y: auto;
+}
+
+.tracking-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.tracking-icon {
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+  padding: 4px;
+}
+
+.tracking-icon:hover {
+  transform: scale(1.2);
+}
+
+.loading, .error {
+  padding: 24px;
+  text-align: center;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.error {
+  color: #f44336;
+}
+
+/* Remove generate-logs-btn styles since we removed the button */
+
+/* Add responsive styles */
+@media screen and (max-width: 1200px) {
+  .tracking-search-bar {
+    width: 250px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .tracking-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .tracking-search-bar {
+    width: 100%;
+  }
+
+  .tracking-table th,
+  .tracking-table td {
+    padding: 8px;
+  }
+}
